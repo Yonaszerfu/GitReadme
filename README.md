@@ -8,7 +8,7 @@
 
 I’m an IT student at Dire Dawa University and a full stack developer. I enjoy building user-friendly websites and applications, from designing engaging interfaces to developing the systems behind them.
 
-## 🔗 Let's Work To Gether
+## 🔗 Let's Connect
 
 <div align="center">
 
