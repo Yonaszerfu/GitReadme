@@ -49,7 +49,7 @@ I’m an IT student at Dire Dawa University and a full stack developer. I enjoy 
   <img alt="Bootstrap" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />
 </p>
 
-## ♨️ Stats
+## ♨️ My Stats
 
 <div align="center">
 
