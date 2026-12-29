@@ -62,8 +62,8 @@ I’m an IT student at Dire Dawa University and a full stack developer. I enjoy 
 <div align="center">
  
 ### 🔥 Thank you for visiting!
- 
-![Profile Views](https://komarev.com/ghpvc/?username=yonaszerfu&label=Profile%20Views&color=0A66C2&style=for-the-badge)
+
+![Profile Views](https://komarev.com/ghpvc/?username=yonaszerfu&label=Profile%20Views&color=0A66C2&style=for-the-badge&base=200)
  
 </div>
 
