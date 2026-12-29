@@ -1,5 +1,9 @@
 <h2 align="center"> It's Me Yonas</h2>
- 
+
+ <div align="center">
+  <img width="100%" alt="Yonas banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1B22,100:223A47&height=200&section=header&text=YONAS&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Turning%20ideas%20into%20apps%2C%20one%20commit%20at%20a%20time&descSize=18&descAlignY=60" />
+</div>
+
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub+Profile;UI%2FUX+Designer;Graphic+Designer;Web+Developer;Full+Stack+Developer;IT+Support;Content+Creator;Media+Manager&color=38BDF8" alt="Typing SVG" />
 </div>
