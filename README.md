@@ -1,25 +1,25 @@
 <h2 align="center">🖐🏽 It's Me Yonas</h2>
-
+ 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub+Profile;UI%2FUX+Designer;Graphic+Designer;Web+Developer;Full+Stack+Developer;IT+Supporter;Content+Creator;Media+Manager&colors=38BDF8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub+Profile;UI%2FUX+Designer;Graphic+Designer;Web+Developer;Full+Stack+Developer;IT+Support;Content+Creator;Media+Manager&color=38BDF8" alt="Typing SVG" />
 </div>
-
+ 
 ## 🧑🏽‍💻 About Me
-
+ 
 I’m an IT student at Dire Dawa University and a full stack developer. I enjoy building user-friendly websites and applications, from designing engaging interfaces to developing the systems behind them.
-
+ 
 ## 🔗 Let's Connect
-
+ 
 <div align="center">
-
+ 
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yonaszerfu5@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yonas-zerfu-730067334)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yonaszerfu)
-
+ 
 </div>
-
+ 
 ## 🤖 Languages and Tools
-
+ 
 <p align="center">
   <img alt="Java" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />&nbsp;
   <img alt="Spring" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />&nbsp;
@@ -48,25 +48,23 @@ I’m an IT student at Dire Dawa University and a full stack developer. I enjoy 
   <img alt="MySQL" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />&nbsp;
   <img alt="Bootstrap" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />
 </p>
-
+ 
 ## ♨️ My Stats
-
+ 
 <div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=yonaszerfu&theme=tokyonight)](https://git.io/streak-stats)
-
+ 
+[![GitHub Streak](https://streak-stats.demolab.com?user=yonaszerfu&theme=radical)](https://git.io/streak-stats)
+ 
+[![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=yonaszerfu&layout=compact&theme=radical&langs_count=6)](https://github.com/yonaszerfu)
+ 
 </div>
-## Stacks
+ 
 <div align="center">
-  
-[![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&langs_count=6)](https://github.com/Yonaszerfu)
-
-  </div>
-  
-<div align="center">
-
+ 
 ### 🔥 Thank you for visiting!
-
-![Profile Views](https://img.shields.io/badge/Profile%20Views-120-0A66C2?style=for-the-badge&logo=github&logoColor=white)
+ 
+![Profile Views](https://komarev.com/ghpvc/?username=yonaszerfu&label=Profile%20Views&color=0A66C2&style=for-the-badge)
+ 
+</div>
 
 </div>
