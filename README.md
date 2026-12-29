@@ -1,7 +1,7 @@
 <h2 align="center"> It's Me </h2>
 
 <div align="center">
-  <img width="100%" alt="Yonka banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:41295A,100:7B4397&height=200&section=header&text=YONKA&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Believer%20%7C%20Designer%20%7C%20Developer&descSize=18&descAlignY=60" />
+  <img width="100%" alt="Yonka banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:2B2B2B&height=200&section=header&text=YONKA&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Believer%20%7C%20Designer%20%7C%20Developer&descSize=18&descAlignY=60" />
 </div>
 
 <div align="center">
