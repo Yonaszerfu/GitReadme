@@ -1,7 +1,9 @@
-<h2 align="center"> It's Me Yonas</h2>
+<h2 align="center"> It's Me </h2>
 
- <div align="center">
-  <img width="100%" alt="Yonas banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1B22,100:223A47&height=200&section=header&text=YONAS&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Turning%20ideas%20into%20apps%2C%20one%20commit%20at%20a%20time&descSize=18&descAlignY=60" />
+<div align="center">
+  <img width="100%" alt="Yonka banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1B22,100:223A47&height=200&section=header&text=YONKA&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Believer%2C%20Designer%2C%20Developer&descSize=18&descAlignY=60" />
+</div>
+
 </div>
 
 <div align="center">
