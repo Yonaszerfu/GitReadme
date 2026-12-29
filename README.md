@@ -5,9 +5,12 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub+Profile;UI%2FUX+Designer;Graphic+Designer;Web+Developer;Full+Stack+Developer;IT+Support;Content+Creator;Media+Manager&color=38BDF8" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub+Profile;UI%2FUX+Designer;Graphic+Designer;Web+Developer;Full+Stack+Developer;IT+Support;Content+Creator;Media+Manager&color=FFFFFF" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub+Profile;UI%2FUX+Designer;Graphic+Designer;Web+Developer;Full+Stack+Developer;IT+Support;Content+Creator;Media+Manager&color=000000" alt="Typing SVG" />
+  </picture>
 </div>
- 
+
 ## 🧑🏽‍💻 About Me
  
 I’m an IT student at Dire Dawa University and a full stack developer. I enjoy building user-friendly websites and applications, from designing engaging interfaces to developing the systems behind them.
