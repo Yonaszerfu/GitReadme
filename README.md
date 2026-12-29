@@ -58,6 +58,10 @@ I’m an IT student at Dire Dawa University and a full stack developer. I enjoy 
 </div>
 
 <div align="center">
+[![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&langs_count=6)](https://github.com/YOUR_USERNAME)
+  </div>
+  
+<div align="center">
 
 ### 🔥 Thank you for visiting!
 
